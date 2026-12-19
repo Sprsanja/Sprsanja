@@ -1,22 +1,28 @@
-## Hi, My name is Sophorn Ratanaksanja
+# Hi, I'm Sanja
 
-**Aspiring Mobile App Developer**
-I'm documenting my journey from beginner to professional developer one project at a time.
+### IT Student | Aspiring IT Professional
 
-**Education:** Business at HRU(Human Resource University) & IT student at the ISTAD(Institution Of Science And Technology Advance Development)
+I'm a Business & IT student at **ISTAD**, based in Phnom Penh, Cambodia. I'm interested in software development, information technology, and practical problem-solving.
 
-**Focus:** Mobile application development 
+Beyond my studies, I have experience in **hospitality and warehouse operations**, where I've developed communication, organization, and operational skills.
 
-**Learning:** Flutter, Dart, Git, databases
+## **Technical Skills**
+- **Programming:** Python, Dart
+- **Frameworks:** Flutter
+- **Tools:** Git, GitHub, Microsoft Office
 
-**Goal:** Becoming a professional developer
+## **Languages**
+- Khmer — Native
+- English — Fluent
+- Japanese — Basic
 
-**My Journey to Becoming Professional Developer**
+## **Currently Learning**
+- Python programming and application development
+- Software development fundamentals
+- Backend development and databases
 
-This GitHub is a record of my progress.
+## **Looking For**
+I'm currently seeking **IT internships and entry-level opportunities** where I can apply my existing skills, gain practical experience, and grow professionally.
 
-From my first Todo List app to complex application, every project shows something new i have learned.
-
-**projects**
-
-Currently working on a Todo List app for personal use, learning flutter as I go.
+## **Projects**
+Check out my repositories below to see what I'm building and learning.
