@@ -2,7 +2,7 @@
 
 ### IT Student | Aspiring IT Professional
 
-I'm a Business & IT student at **ISTAD**, based in Phnom Penh, Cambodia. I'm interested in software development, information technology, and practical problem-solving.
+I'm an IT student at **ISTAD**, based in Phnom Penh, Cambodia. I'm interested in software development, information technology, and practical problem-solving.
 
 Beyond my studies, I have experience in **hospitality and warehouse operations**, where I've developed communication, organization, and operational skills.
 
